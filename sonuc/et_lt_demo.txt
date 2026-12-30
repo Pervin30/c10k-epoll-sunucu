@@ -1,0 +1,12 @@
+epoll sunucu: port 8099, LT
+epoll_wait=6 olay=6 istek=1 reddedilen=0
+==> LT, tek okuma: yanıt geldi
+
+epoll sunucu: port 8099, ET
+epoll_wait=3 olay=3 istek=0 reddedilen=0
+==> ET, tek okuma (hatalı): YANIT YOK (veri tamponda kaldı)
+
+epoll sunucu: port 8099, ET
+epoll_wait=3 olay=3 istek=1 reddedilen=0
+==> ET, EAGAIN'e kadar okuma: yanıt geldi
+
