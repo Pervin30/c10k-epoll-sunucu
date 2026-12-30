@@ -18,6 +18,7 @@ ve epoll olay döngüsü (`sunucu_epoll.c`, LT ve ET).
 ## Ölçüm ve deneyler
     ./olc.sh                  # 3 model x 5 tekrar, 10 000 bağlantı; sonuc/ klasörü
     python3 et_lt_demo.py     # ET ve LT tetikleme farkı
+    ./strace_olc.sh           # LT ve ET'de sistem çağrısı sayıları (strace -c)
     ./kirilma.sh fd           # fd sınırı
     ./kirilma.sh oldur        # yük altında kill -9
     ./kirilma.sh bellek       # 64 MB bellek sınırı (sudo)
@@ -37,4 +38,4 @@ ve epoll olay döngüsü (`sunucu_epoll.c`, LT ve ET).
 
 ## Yapay zekâ kullanımı
 Claude (Anthropic): sunucuların, ölçüm ve kırılma betiklerinin ilk sürümü.
-Doğrulama: Ubuntu 24.04 sanal makinemde derledim; ET/LT deneyini, 5 tekrarlı ölçümü ve üç kırılma testini çalıştırdım.
+Doğrulama: Ubuntu 24.04 sanal makinemde derledim; ET/LT deneyini, 5 tekrarlı ölçümü, strace ölçümünü ve üç kırılma testini çalıştırdım.
