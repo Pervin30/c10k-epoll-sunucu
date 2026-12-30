@@ -1,0 +1,27 @@
+=== ./sunucu_thread : fd ===
+thread sunucu: port 8080
+Running 5s test @ http://127.0.0.1:8080/
+  2 threads and 500 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency     6.90ms    3.18ms  32.04ms   78.10%
+    Req/Sec     3.09k     1.09k    5.06k    61.11%
+  17257 requests in 5.10s, 1.17MB read
+  Socket errors: connect 0, read 73838, write 0, timeout 0
+Requests/sec:   3384.33
+Transfer/sec:    234.66KB
+açık fd: 4
+Merhaba  <- sunucu yanıt veriyor
+=== ./sunucu_epoll : fd ===
+epoll sunucu: port 8080, LT
+Running 5s test @ http://127.0.0.1:8080/
+  2 threads and 500 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency     6.68ms    1.71ms  22.82ms   84.39%
+    Req/Sec     4.43k     1.04k    6.16k    56.12%
+  44378 requests in 5.09s, 3.00MB read
+  Socket errors: connect 0, read 190923, write 0, timeout 0
+Requests/sec:   8725.37
+Transfer/sec:    604.98KB
+açık fd: 6
+Merhaba  <- sunucu yanıt veriyor
+epoll_wait=191638 olay=235911 istek=44473 reddedilen=191329

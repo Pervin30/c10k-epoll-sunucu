@@ -1,0 +1,2 @@
+epoll sunucu: port 8080, ET
+epoll_wait=3700 olay=1760528 istek=1749420 reddedilen=0

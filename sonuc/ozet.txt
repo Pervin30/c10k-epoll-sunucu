@@ -1,0 +1,36 @@
+
+thread (n=5)
+  baglanti                   10000.00 ± 0.00
+  thread                     10001.00 ± 0.00
+  rss_kb                    124612.80 ± 1.79
+  vsz_kb                  81965452.00 ± 0.00
+  cekirdek_yigin_kb         160080.00 ± 23.32
+  cs_saniye                  25431.00 ± 1485.47
+  istek_saniye               15279.53 ± 465.92
+  p50_ms                       298.73 ± 16.79
+  p99_ms                      3061.97 ± 2911.01
+  soket_hatasi                 260.00 ± 581.38
+
+epoll_lt (n=5)
+  baglanti                   10000.00 ± 0.00
+  thread                         1.00 ± 0.00
+  rss_kb                      1643.20 ± 1.79
+  vsz_kb                      3572.00 ± 0.00
+  cekirdek_yigin_kb             80.00 ± 16.00
+  cs_saniye                     48.00 ± 14.28
+  istek_saniye               69296.32 ± 1768.53
+  p50_ms                       131.88 ± 3.64
+  p99_ms                       219.70 ± 9.24
+  soket_hatasi                   0.00 ± 0.00
+
+epoll_et (n=5)
+  baglanti                   10000.00 ± 0.00
+  thread                         1.00 ± 0.00
+  rss_kb                      1642.40 ± 2.19
+  vsz_kb                      3572.00 ± 0.00
+  cekirdek_yigin_kb             68.80 ± 20.86
+  cs_saniye                     50.20 ± 26.26
+  istek_saniye               59169.85 ± 4223.27
+  p50_ms                       161.17 ± 13.54
+  p99_ms                       266.54 ± 26.88
+  soket_hatasi                   0.00 ± 0.00

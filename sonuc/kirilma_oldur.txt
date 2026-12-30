@@ -1,0 +1,33 @@
+=== ./sunucu_thread : oldur ===
+thread sunucu: port 8080
+Running 8s test @ http://127.0.0.1:8080/
+  2 threads and 1000 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency    23.96ms   21.10ms 354.69ms   96.31%
+    Req/Sec    11.05k     3.53k   18.30k    75.47%
+  64813 requests in 8.04s, 4.39MB read
+  Socket errors: connect 0, read 1336, write 393696, timeout 0
+Requests/sec:   8062.26
+Transfer/sec:    559.00KB
+./kirilma.sh: line 15: 51883 Killed                  $S
+SUNUCU YANIT VERMİYOR
+thread sunucu: port 8080
+yeniden başlatıldı:
+Merhaba  <- sunucu yanıt veriyor
+=== ./sunucu_epoll : oldur ===
+epoll sunucu: port 8080, LT
+Running 8s test @ http://127.0.0.1:8080/
+  2 threads and 1000 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency    18.12ms    3.62ms  46.19ms   82.29%
+    Req/Sec    27.17k     2.01k   31.63k    75.00%
+  151907 requests in 8.06s, 10.29MB read
+  Socket errors: connect 0, read 1393, write 418469, timeout 0
+Requests/sec:  18836.68
+Transfer/sec:      1.28MB
+./kirilma.sh: line 15: 52896 Killed                  $S
+SUNUCU YANIT VERMİYOR
+epoll sunucu: port 8080, LT
+yeniden başlatıldı:
+Merhaba  <- sunucu yanıt veriyor
+epoll_wait=3 olay=3 istek=1 reddedilen=0
